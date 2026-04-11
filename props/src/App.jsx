@@ -5,11 +5,11 @@ import './App.css'
 
 function App() {
   const users = [
-  { id: 1, name: "Marko", age: 17, city: "Kragujevac", email: "marko@mail.com" },
-  { id: 2, name: "Ana", age: 18, city: "Beograd" },
-  { id: 3, name: "Jovan", age: 19, city: "Novi Sad", email: "jovan@mail.com" },
-  { id: 4, name: "Anel", age: 29, city: "NYC", email: "anel@mail.com" },
-  { id: 5, name: "Sara", age: 25, city: "Los Angeles", email: "sara@mail.com" }
+  { id: 1, name: "Marko", age: 17, city: "Kragujevac", email: "marko@mail.com", online: true },
+  { id: 2, name: "Ana", age: 18, city: "Beograd", online: false},
+  { id: 3, name: "Jovan", age: 19, city: "Novi Sad", email: "jovan@mail.com", online: true },
+  { id: 4, name: "Anel", age: 29, city: "NYC", email: "anel@mail.com" ,online: false},
+  { id: 5, name: "Sara", age: 25, city: "Los Angeles", email: "sara@mail.com", online: true },
 ];
 
 
@@ -22,6 +22,7 @@ function App() {
         age={user.age}
         city={user.city}
         email={user.email}
+        isOnline={user.online}
       />
     )
   })
